@@ -1,7 +1,9 @@
 <template>
   <section class="min-h-screen flex flex-col justify-center">
     <div class="text-center py-8">
-      <p class="font-fraunces font-bold text-[hsl(210,4%,67%)]">
+      <p
+        class="font-fraunces font-bold tracking-[0.15em] text-[hsl(210,4%,67%)]"
+      >
         CLIENT TESTIMONIALS
       </p>
     </div>
