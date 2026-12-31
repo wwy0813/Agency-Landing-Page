@@ -1,0 +1,3 @@
+<template>
+  <p>this is a about page</p>
+</template>

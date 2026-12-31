@@ -8,7 +8,9 @@
       </p>
     </div>
     <div class="grid grid-cols-1 md:grid-cols-3">
-      <div class="flex flex-col items-center justify-center py-16 px-6 gap-6">
+      <div
+        class="flex flex-col items-center justify-center text-center py-16 px-6 gap-6"
+      >
         <img
           src="/images/image-emily.jpg"
           alt=""
@@ -20,12 +22,18 @@
           We put our trust in Sunnyside and they delivered, making sure our
           needs were met and deadlines were always hit.
         </p>
-        <p class="font-fraunces font-black text-[hsl(212,27%,19%)]">Emily R.</p>
+        <p
+          class="font-fraunces font-black text-[hsl(212,27%,19%)] text-[18px] mt-8"
+        >
+          Emily R.
+        </p>
         <p class="font-barlow font-semibold text-[hsl(232,10%,55%)]">
           Marketing Director
         </p>
       </div>
-      <div class="flex flex-col items-center justify-center py-16 px-6 gap-6">
+      <div
+        class="flex flex-col items-center justify-center text-center py-16 px-6 gap-6"
+      >
         <img
           src="/images/image-thomas.jpg"
           alt=""
@@ -37,14 +45,18 @@
           Sunnyside's enthusiasm coupled with their keen interest in our brand's
           success made it a satisfying and enjoyable experience.
         </p>
-        <p class="font-fraunces font-black text-[hsl(212,27%,19%)]">
+        <p
+          class="font-fraunces font-black text-[hsl(212,27%,19%)] text-[18px] mt-8"
+        >
           Thomas S.
         </p>
         <p class="font-barlow font-semibold text-[hsl(232,10%,55%)]">
           Chief Operating Officer
         </p>
       </div>
-      <div class="flex flex-col items-center justify-center py-16 px-6 gap-6">
+      <div
+        class="flex flex-col items-center justify-center text-center py-16 px-6 gap-6"
+      >
         <img
           src="/images/image-jennie.jpg"
           alt=""
@@ -56,7 +68,9 @@
           Incredible end result! Our sales increased over 400% when we worked
           with Sunnyside. Highly recommended!
         </p>
-        <p class="font-fraunces font-black text-[hsl(212,27%,19%)]">
+        <p
+          class="font-fraunces font-black text-[hsl(212,27%,19%)] text-[18px] mt-8"
+        >
           Jennie F.
         </p>
         <p class="font-barlow font-semibold text-[hsl(232,10%,55%)]">
