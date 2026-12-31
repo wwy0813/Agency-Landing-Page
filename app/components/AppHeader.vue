@@ -19,7 +19,7 @@ const navlinks = [
           <li v-for="link in navlinks" :key="link.to">
             <NuxtLink
               :to="link.to"
-              class="text-white px-4 py-2.5 rounded-full transition-colors hover:bg-white hover:text-black router-link-active:bg-white router-link-active:text-black"
+              class="font-barlow font-semibold text-white px-4 py-2.5 rounded-full transition-colors hover:bg-white hover:text-black router-link-active:bg-white router-link-active:text-black"
             >
               {{ link.label }}
             </NuxtLink>
@@ -71,7 +71,7 @@ const navlinks = [
         <li v-for="link in navlinks" :key="link.to">
           <NuxtLink
             :to="link.to"
-            class="inline-block text-[hsl(232,10%,55%)] text-center px-3 py-2.5 rounded-full transition-colors hover:bg-[hsl(51,100%,49%)] hover:text-[hsl(212,27%,19%)] router-link-active:bg-white router-link-active:text-black"
+            class="inline-block font-barlow font-semibold text-[hsl(232,10%,55%)] text-center px-3 py-2.5 rounded-full transition-colors hover:bg-[hsl(51,100%,49%)] hover:text-[hsl(212,27%,19%)] router-link-active:bg-white router-link-active:text-black"
             @click="isMenuOpen = false"
           >
             {{ link.label }}
