@@ -3,7 +3,7 @@
     <div class="text-center py-8">
       <p class="font-bold text-[hsl(210,4%,67%)]">CLIENT TESTIMONIALS</p>
     </div>
-    <div class="grid grid-rows-1 grid-cols-3">
+    <div class="grid grid-cols-1 md:grid-cols-3">
       <div class="flex flex-col items-center justify-center py-16 px-6 gap-6">
         <img
           src="/images/image-emily.jpg"

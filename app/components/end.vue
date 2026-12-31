@@ -1,17 +1,53 @@
 <template>
   <div class="min-h-screen flex flex-col justify-center">
-    <div class="grid grid-cols-4 grid-rows-1">
+    <div class="grid grid-cols-2 md:grid-cols-4">
       <div>
-        <img src="/images/desktop/image-gallery-milkbottles.jpg" alt="" />
+        <img
+          src="/images/desktop/image-gallery-milkbottles.jpg"
+          alt=""
+          class="w-full h-auto hidden md:block"
+        />
+        <img
+          src="/images/mobile/image-gallery-milkbottles.jpg"
+          alt=""
+          class="w-full h-auto block md:hidden"
+        />
       </div>
       <div>
-        <img src="/images/desktop/image-gallery-orange.jpg" alt="" />
+        <img
+          src="/images/desktop/image-gallery-orange.jpg"
+          alt=""
+          class="w-full h-auto hidden md:block"
+        />
+        <img
+          src="/images/mobile/image-gallery-orange.jpg"
+          alt=""
+          class="w-full h-auto block md:hidden"
+        />
       </div>
       <div>
-        <img src="/images/desktop/image-gallery-cone.jpg" alt="" />
+        <img
+          src="/images/desktop/image-gallery-cone.jpg"
+          alt=""
+          class="w-full h-auto hidden md:block"
+        />
+        <img
+          src="/images/mobile/image-gallery-cone.jpg"
+          alt=""
+          class="w-full h-auto block md:hidden"
+        />
       </div>
       <div>
-        <img src="/images/desktop/image-gallery-sugarcubes.jpg" alt="" />
+        <img
+          src="/images/desktop/image-gallery-sugarcubes.jpg"
+          alt=""
+          class="w-full h-auto hidden md:block"
+        />
+        <img
+          src="/images/mobile/image-gallery-sugar-cubes.jpg"
+          alt=""
+          class="w-full h-auto block md:hidden"
+        />
       </div>
     </div>
     <div class="bg-[hsl(170,38%,71%)] flex-1 flex flex-col justify-center">

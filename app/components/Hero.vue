@@ -3,19 +3,19 @@
     <img
       src="/images/desktop/image-header.jpg"
       alt=""
-      class="w-full h-auto hidden md:block"
+      class="absolute inset-0 object-cover w-full h-full hidden md:block"
     />
     <img
       src="/images/mobile/image-header.jpg"
       alt=""
-      class="w-full h-auto block md:hidden"
+      class="absolute inset-0 object-cover w-full h-full block md:hidden"
     />
     <AppHeader />
     <div
       class="absolute inset-0 flex flex-col gap-6 items-center justify-center -translate-y-40"
     >
       <p
-        class="text-white text-3xl md:text-5xl font-bold tracking-wide tet-center px-6"
+        class="font-fraunces font-black text-white text-3xl md:text-5xl tracking-wide text-center px-6"
       >
         WE ARE CREATIVES
       </p>
